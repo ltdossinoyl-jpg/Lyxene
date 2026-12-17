@@ -40,7 +40,7 @@ const INSTAGRAM_URL = 'https://www.instagram.com/lyxen.e?vrfl=MW42MXFkNmwxZTAwbA
 
 const TikTokIcon = ({ className = "w-5 h-5" }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor">
-    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.49 6.31 6.31 0 0 0 1.86-4.49V8.75a8.16 8.16 0 0 0 4.91 1.63v-3.45a4.85 4.85 0 0 1-1-.24z"/>
+    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.49 6.31 6.31 0 0 0 1.86-4.49V8.75a8.16 8.16 0 0 0 4.91 1.63v-3.45a4.85 4.85 0 0 1-1-.24z" />
   </svg>
 );
 
@@ -54,8 +54,8 @@ const translations = {
     discoverProducts: "Découvrir la Gamme",
     bundleOffer: "Pack Complet 3-en-1 (Best-Seller)",
     saveBadge: "Économisez 55%",
-    pricePack: "289 DH",
-    oldPricePack: "489 DH",
+    pricePack: "299 DH",
+    oldPricePack: "399 DH",
     featuresTitle: "Pourquoi Choisir LYXENESKIN ?",
     feat1Title: "Formule Clinique & Douce",
     feat1Desc: "Enrichie en Acide Salicylique pour déboucher les pores sans agresser la barrière cutanée.",
@@ -104,8 +104,8 @@ const translations = {
     discoverProducts: "اكتشفي المنتجات",
     bundleOffer: "المجموعة الكاملة 3 في 1 (الأكثر مبيعاً)",
     saveBadge: "خصم 55%",
-    pricePack: "289 درهم",
-    oldPricePack: "489 درهم",
+    pricePack: "299 درهم",
+    oldPricePack: "399 درهم",
     featuresTitle: "لماذا تختارين LYXENESKIN ؟",
     feat1Title: "تركيبة طبية لطيفة",
     feat1Desc: "بحمض الساليسيليك الفعّال في تنظيف المسام بعمق دون تجفيف البشرة.",
@@ -154,8 +154,8 @@ const translations = {
     discoverProducts: "Explore Products",
     bundleOffer: "Complete 3-Piece Routine (Best Seller)",
     saveBadge: "Save 55%",
-    pricePack: "289 DH",
-    oldPricePack: "489 DH",
+    pricePack: "299 DH",
+    oldPricePack: "399 DH",
     featuresTitle: "Why Choose LYXENESKIN ?",
     feat1Title: "Clinical Grade & Gentle",
     feat1Desc: "Salicylic acid unclogs deep pores without damaging your delicate skin moisture barrier.",
@@ -250,8 +250,8 @@ const PACK_PRODUCT = {
   subtitle: "La routine complète : Gel Nettoyant (200ml) + Sérum Éclaircissant (50ml) + Crème Éclaircissante (50ml). Tout ce qu'il faut pour un teint unifié, net et éclatant.",
   arSubtitle: "الروتين الكامل: جل منظف (200 مل) + سيروم مفتح (50 مل) + كريم مبيض ومرطب (50 مل). كل ما تحتاجينه لبشرة صافية ومشرقة.",
   enSubtitle: "The complete routine: Cleansing Gel (200ml) + Brightening Serum (50ml) + Radiant Cream (50ml). Everything you need for clear, glowing skin.",
-  price: 289,
-  priceLabel: "289 DH",
+  price: 299,
+  priceLabel: "299 DH",
   tag: "Pack Complet",
   badge: "Offre Spéciale",
   image: "/images/pack-complet.jpg",
@@ -273,7 +273,7 @@ export default function App() {
       localStorage.setItem('lyxene_lang', newLang);
       document.documentElement.lang = newLang;
       document.documentElement.dir = newLang === 'ar' ? 'rtl' : 'ltr';
-    } catch (e) {}
+    } catch (e) { }
   };
   const [products, setProducts] = useState(INITIAL_PRODUCTS);
   const [cart, setCart] = useState([]);
@@ -969,7 +969,7 @@ export default function App() {
               className="bg-[#F7F4EE] hover:bg-white text-[#2D4030] px-6 py-3.5 rounded-2xl font-bold text-xs uppercase tracking-wider transition shadow-lg flex-shrink-0 flex items-center gap-2 cursor-pointer"
             >
               <Package className="w-4 h-4" />
-              {isRTL ? "اطلبي المجموعة كاملة — 289 درهم" : "Commander la Routine — 289 DH"}
+              {isRTL ? "اطلبي المجموعة كاملة — 299 درهم" : "Commander la Routine — 299 DH"}
             </button>
           </div>
 
@@ -1495,7 +1495,7 @@ export default function App() {
       {/* 7. Footer */}
       <footer className="bg-[#2D4030] text-[#F7F4EE] py-12 px-6 border-t border-[#405844]">
         <div className="max-w-6xl mx-auto space-y-8">
-          
+
           <div className="flex flex-col md:flex-row justify-between items-center gap-6">
             <div className="flex items-center gap-3">
               <img
